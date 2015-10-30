@@ -2,10 +2,10 @@ Welcome to the Dino-Build wiki!
 
 je suis Romain ami de JY95 ! 
 
-dino-build est un Helper pour dinoRPG (ce jeu de merde !!!!! )
+dino-build est un Helper pour dinoRPG (ce jeu Merveilleux -_-)
 
 
-non je rigole JY95 aime y jouer ...
+JY95 aime y jouer entre 2 failles de sécurité ksssss.
 
 a+ dans le bus 
 
